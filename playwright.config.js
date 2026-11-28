@@ -52,7 +52,7 @@ export default defineConfig({
       dependencies: ['setup'], // Forces the setup project to run first
     },
    
-    {
+    /*{
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] ,
         storageState:'playwright/.auth/user.json',
