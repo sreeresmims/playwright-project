@@ -22,6 +22,6 @@ test.describe('RegressionTest',()=>{
 
          // Verify item is removed
 
-       await expect(page.locator('.cart_item')).toHaveCount(1);
+       await expect(page.locator('.cart_item')).toHaveCount(0);
     })
 })
