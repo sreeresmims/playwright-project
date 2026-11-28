@@ -4,6 +4,9 @@ pipeline {
 
     environment {
         BASE_URL = 'https://www.saucedemo.com'
+       
+    PATH = "/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+
     }
 
     stages {
